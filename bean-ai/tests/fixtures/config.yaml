@@ -1,0 +1,20 @@
+# FAKE fixture config used by tests.
+ledger: ledger.bean
+index_dir: .bean-ai-test
+ollama:
+  host: http://127.0.0.1:11434
+classify:
+  batch_size: 4
+sources:
+  demo_cc:
+    account: Liabilities:CreditCard:Demo
+    columns: {date: 交易日期, amount: 金额, payee: 商户, narration: 摘要}
+    amount_sign: expense_positive
+    filter_column: 状态
+    skip_values: [交易关闭]
+  demo_bank:
+    account: Assets:Bank:Demo
+    encoding: gbk
+    date_format: "%Y-%m-%d %H:%M:%S"
+    columns: {date: 交易时间, amount: 金额, payee: 对方户名, narration: 用途, direction: 收/支}
+    direction_values: {expense: [支出], income: [收入]}

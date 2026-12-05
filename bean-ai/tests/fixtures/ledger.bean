@@ -1,0 +1,473 @@
+; FAKE DATA for tests. Not a real ledger.
+option "title" "bean-ai fixture"
+option "operating_currency" "CNY"
+
+2023-01-01 open Assets:Bank:Demo CNY
+2023-01-01 open Liabilities:CreditCard:Demo CNY
+2023-01-01 open Expenses:Food:Coffee CNY
+2023-01-01 open Expenses:Food:Delivery CNY
+2023-01-01 open Expenses:Food:Groceries CNY
+2023-01-01 open Expenses:Food:Restaurant CNY
+2023-01-01 open Expenses:Transport:Taxi CNY
+2023-01-01 open Expenses:Transport:Metro CNY
+2023-01-01 open Expenses:Utilities:Phone CNY
+2023-01-01 open Expenses:Digital:Subscriptions CNY
+2023-01-01 open Expenses:Shopping:Electronics CNY
+2023-01-01 open Expenses:Shopping:Home CNY
+2023-01-01 open Expenses:Health:Pharmacy CNY
+2023-01-01 open Income:Salary CNY
+2023-01-01 open Income:Interest CNY
+2023-01-01 open Expenses:Misc:Old CNY
+2023-06-01 close Expenses:Misc:Old
+
+2024-01-03 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-01-04 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -355.75 CNY
+  Expenses:Food:Restaurant  355.75 CNY
+
+2024-01-05 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -37.80 CNY
+  Expenses:Food:Delivery  37.80 CNY
+
+2024-01-06 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -17.44 CNY
+  Expenses:Transport:Taxi  17.44 CNY
+
+2024-01-06 * "京东" "耳机"
+  Liabilities:CreditCard:Demo  -399.00 CNY
+  Expenses:Shopping:Electronics  399.00 CNY
+
+2024-01-08 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -198.86 CNY
+  Expenses:Food:Restaurant  198.86 CNY
+
+2024-01-09 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -195.96 CNY
+  Expenses:Food:Restaurant  195.96 CNY
+
+2024-01-10 * "示例公司" "工资"
+  Assets:Bank:Demo  20000.00 CNY
+  Income:Salary  -20000.00 CNY
+
+2024-01-12 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -58.16 CNY
+  Expenses:Food:Delivery  58.16 CNY
+
+2024-01-12 * "信用卡还款"
+  Assets:Bank:Demo  -3000.00 CNY
+  Liabilities:CreditCard:Demo  3000.00 CNY
+
+2024-01-15 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -36.08 CNY
+  Expenses:Food:Coffee  36.08 CNY
+
+2024-01-17 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -41.67 CNY
+  Expenses:Food:Coffee  41.67 CNY
+
+2024-01-18 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -106.34 CNY
+  Expenses:Food:Groceries  106.34 CNY
+
+2024-01-19 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -44.98 CNY
+  Expenses:Food:Delivery  44.98 CNY
+
+2024-01-20 * "地铁" "交通卡充值"
+  Assets:Bank:Demo  -100.00 CNY
+  Expenses:Transport:Metro  100.00 CNY
+
+2024-01-22 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -76.49 CNY
+  Expenses:Food:Groceries  76.49 CNY
+
+2024-01-25 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -39.21 CNY
+  Expenses:Transport:Taxi  39.21 CNY
+
+2024-01-28 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -44.75 CNY
+  Expenses:Food:Delivery  44.75 CNY
+
+2024-01-31 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -47.27 CNY
+  Expenses:Transport:Taxi  47.27 CNY
+
+2024-02-03 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -389.85 CNY
+  Expenses:Food:Restaurant  389.85 CNY
+
+2024-02-05 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -45.31 CNY
+  Expenses:Health:Pharmacy  45.31 CNY
+
+2024-02-06 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -171.84 CNY
+  Expenses:Food:Groceries  171.84 CNY
+
+2024-02-07 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -45.10 CNY
+  Expenses:Food:Delivery  45.10 CNY
+
+2024-02-10 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -81.26 CNY
+  Expenses:Health:Pharmacy  81.26 CNY
+
+2024-02-10 * "京东" "收纳盒"
+  Liabilities:CreditCard:Demo  -59.90 CNY
+  Expenses:Shopping:Home  59.90 CNY
+
+2024-02-10 * "示例公司" "工资"
+  Assets:Bank:Demo  20000.00 CNY
+  Income:Salary  -20000.00 CNY
+
+2024-02-12 * "信用卡还款"
+  Assets:Bank:Demo  -3000.00 CNY
+  Liabilities:CreditCard:Demo  3000.00 CNY
+
+2024-02-13 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -40.16 CNY
+  Expenses:Health:Pharmacy  40.16 CNY
+
+2024-02-14 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -42.92 CNY
+  Expenses:Food:Delivery  42.92 CNY
+
+2024-02-15 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-02-16 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -49.52 CNY
+  Expenses:Health:Pharmacy  49.52 CNY
+
+2024-02-19 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -51.76 CNY
+  Expenses:Food:Delivery  51.76 CNY
+
+2024-02-20 * "地铁" "交通卡充值"
+  Assets:Bank:Demo  -100.00 CNY
+  Expenses:Transport:Metro  100.00 CNY
+
+2024-02-22 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-02-24 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-02-27 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -60.59 CNY
+  Expenses:Health:Pharmacy  60.59 CNY
+
+2024-02-29 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -54.40 CNY
+  Expenses:Food:Delivery  54.40 CNY
+
+2024-03-02 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -68.79 CNY
+  Expenses:Health:Pharmacy  68.79 CNY
+
+2024-03-03 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -38.24 CNY
+  Expenses:Food:Coffee  38.24 CNY
+
+2024-03-05 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -39.92 CNY
+  Expenses:Health:Pharmacy  39.92 CNY
+
+2024-03-07 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-03-08 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -44.88 CNY
+  Expenses:Health:Pharmacy  44.88 CNY
+
+2024-03-10 * "示例公司" "工资"
+  Assets:Bank:Demo  20000.00 CNY
+  Income:Salary  -20000.00 CNY
+
+2024-03-11 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -42.28 CNY
+  Expenses:Food:Delivery  42.28 CNY
+
+2024-03-12 * "中国移动" "话费"
+  Liabilities:CreditCard:Demo  -58.00 CNY
+  Expenses:Utilities:Phone  58.00 CNY
+
+2024-03-12 * "信用卡还款"
+  Assets:Bank:Demo  -3000.00 CNY
+  Liabilities:CreditCard:Demo  3000.00 CNY
+
+2024-03-13 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -40.86 CNY
+  Expenses:Transport:Taxi  40.86 CNY
+
+2024-03-15 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -30.82 CNY
+  Expenses:Food:Delivery  30.82 CNY
+
+2024-03-17 * "中国移动" "话费"
+  Liabilities:CreditCard:Demo  -58.00 CNY
+  Expenses:Utilities:Phone  58.00 CNY
+
+2024-03-18 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -413.28 CNY
+  Expenses:Food:Restaurant  413.28 CNY
+
+2024-03-20 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -446.35 CNY
+  Expenses:Food:Restaurant  446.35 CNY
+
+2024-03-20 * "地铁" "交通卡充值"
+  Assets:Bank:Demo  -100.00 CNY
+  Expenses:Transport:Metro  100.00 CNY
+
+2024-03-23 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -438.59 CNY
+  Expenses:Food:Restaurant  438.59 CNY
+
+2024-03-24 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -31.17 CNY
+  Expenses:Food:Delivery  31.17 CNY
+
+2024-03-25 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -15.78 CNY
+  Expenses:Transport:Taxi  15.78 CNY
+
+2024-03-28 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -102.04 CNY
+  Expenses:Food:Groceries  102.04 CNY
+
+2024-03-29 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -127.03 CNY
+  Expenses:Food:Groceries  127.03 CNY
+
+2024-03-31 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-03-31 * "京东" "充电器"
+  Liabilities:CreditCard:Demo  -129.00 CNY
+  Expenses:Shopping:Electronics  129.00 CNY
+
+2024-04-01 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -34.39 CNY
+  Expenses:Food:Coffee  34.39 CNY
+
+2024-04-04 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -287.48 CNY
+  Expenses:Food:Restaurant  287.48 CNY
+
+2024-04-06 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -41.85 CNY
+  Expenses:Food:Delivery  41.85 CNY
+
+2024-04-08 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -30.67 CNY
+  Expenses:Food:Coffee  30.67 CNY
+
+2024-04-09 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -31.36 CNY
+  Expenses:Health:Pharmacy  31.36 CNY
+
+2024-04-10 * "示例公司" "工资"
+  Assets:Bank:Demo  20000.00 CNY
+  Income:Salary  -20000.00 CNY
+
+2024-04-11 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -29.43 CNY
+  Expenses:Food:Coffee  29.43 CNY
+
+2024-04-12 * "信用卡还款"
+  Assets:Bank:Demo  -3000.00 CNY
+  Liabilities:CreditCard:Demo  3000.00 CNY
+
+2024-04-14 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -145.86 CNY
+  Expenses:Food:Groceries  145.86 CNY
+
+2024-04-16 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -28.98 CNY
+  Expenses:Food:Coffee  28.98 CNY
+
+2024-04-17 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -220.11 CNY
+  Expenses:Food:Restaurant  220.11 CNY
+
+2024-04-19 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-04-20 * "地铁" "交通卡充值"
+  Assets:Bank:Demo  -100.00 CNY
+  Expenses:Transport:Metro  100.00 CNY
+
+2024-04-22 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-04-24 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -29.04 CNY
+  Expenses:Food:Delivery  29.04 CNY
+
+2024-04-26 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -53.63 CNY
+  Expenses:Health:Pharmacy  53.63 CNY
+
+2024-04-28 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -30.04 CNY
+  Expenses:Food:Delivery  30.04 CNY
+
+2024-05-01 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-05-04 * "中国移动" "话费"
+  Liabilities:CreditCard:Demo  -58.00 CNY
+  Expenses:Utilities:Phone  58.00 CNY
+
+2024-05-06 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -142.61 CNY
+  Expenses:Food:Groceries  142.61 CNY
+
+2024-05-07 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-05-08 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -38.61 CNY
+  Expenses:Food:Coffee  38.61 CNY
+
+2024-05-10 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -49.37 CNY
+  Expenses:Food:Delivery  49.37 CNY
+
+2024-05-10 * "示例公司" "工资"
+  Assets:Bank:Demo  20000.00 CNY
+  Income:Salary  -20000.00 CNY
+
+2024-05-12 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-05-12 * "信用卡还款"
+  Assets:Bank:Demo  -3000.00 CNY
+  Liabilities:CreditCard:Demo  3000.00 CNY
+
+2024-05-13 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-05-14 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-05-17 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -54.86 CNY
+  Expenses:Transport:Taxi  54.86 CNY
+
+2024-05-18 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -68.19 CNY
+  Expenses:Transport:Taxi  68.19 CNY
+
+2024-05-20 * "地铁" "交通卡充值"
+  Assets:Bank:Demo  -100.00 CNY
+  Expenses:Transport:Metro  100.00 CNY
+
+2024-05-21 * "滴滴出行" "打车"
+  Liabilities:CreditCard:Demo  -27.99 CNY
+  Expenses:Transport:Taxi  27.99 CNY
+
+2024-05-23 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-05-26 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -41.85 CNY
+  Expenses:Food:Coffee  41.85 CNY
+
+2024-05-28 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -38.14 CNY
+  Expenses:Health:Pharmacy  38.14 CNY
+
+2024-05-31 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-06-02 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-06-04 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -32.72 CNY
+  Expenses:Food:Delivery  32.72 CNY
+
+2024-06-05 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -33.77 CNY
+  Expenses:Health:Pharmacy  33.77 CNY
+
+2024-06-06 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -63.68 CNY
+  Expenses:Health:Pharmacy  63.68 CNY
+
+2024-06-09 * "星巴克" "拿铁"
+  Liabilities:CreditCard:Demo  -34.71 CNY
+  Expenses:Food:Coffee  34.71 CNY
+
+2024-06-10 * "示例公司" "工资"
+  Assets:Bank:Demo  20000.00 CNY
+  Income:Salary  -20000.00 CNY
+
+2024-06-12 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-06-12 * "信用卡还款"
+  Assets:Bank:Demo  -3000.00 CNY
+  Liabilities:CreditCard:Demo  3000.00 CNY
+
+2024-06-15 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -54.21 CNY
+  Expenses:Food:Delivery  54.21 CNY
+
+2024-06-16 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -391.22 CNY
+  Expenses:Food:Restaurant  391.22 CNY
+
+2024-06-17 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -82.23 CNY
+  Expenses:Health:Pharmacy  82.23 CNY
+
+2024-06-19 * "Apple" "iCloud 订阅"
+  Liabilities:CreditCard:Demo  -21.00 CNY
+  Expenses:Digital:Subscriptions  21.00 CNY
+
+2024-06-20 * "海底捞" "聚餐"
+  Liabilities:CreditCard:Demo  -305.05 CNY
+  Expenses:Food:Restaurant  305.05 CNY
+
+2024-06-20 * "地铁" "交通卡充值"
+  Assets:Bank:Demo  -100.00 CNY
+  Expenses:Transport:Metro  100.00 CNY
+
+2024-06-23 * "美团外卖" "午餐"
+  Liabilities:CreditCard:Demo  -50.37 CNY
+  Expenses:Food:Delivery  50.37 CNY
+
+2024-06-24 * "盒马鲜生" "买菜"
+  Liabilities:CreditCard:Demo  -64.41 CNY
+  Expenses:Food:Groceries  64.41 CNY
+
+2024-06-27 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -76.46 CNY
+  Expenses:Health:Pharmacy  76.46 CNY
+
+2024-06-28 * "大药房" "感冒药"
+  Liabilities:CreditCard:Demo  -66.01 CNY
+  Expenses:Health:Pharmacy  66.01 CNY

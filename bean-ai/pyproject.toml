@@ -1,0 +1,29 @@
+[project]
+name = "bean-ai"
+version = "0.1.0"
+description = "Classify bank/credit-card CSV exports into beancount drafts with a local Ollama model (no cloud LLM)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beancount>=3.0",
+    "beangulp>=0.2",
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+bean-ai = "bean_ai.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bean_ai"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["ollama: needs a running local Ollama (set BEAN_AI_OLLAMA_SMOKE=1)"]
