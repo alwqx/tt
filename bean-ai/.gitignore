@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Never commit real data: indexes, drafts and eval outputs stay local.
+.bean-ai/
+*.draft.bean
+eval-*.csv
+.bean-ai-test/

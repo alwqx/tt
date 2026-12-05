@@ -1,0 +1,52 @@
+# bean-ai 配置示例。复制到你本机（建议放在账本仓库之外，或加入 .gitignore），按需修改。
+# 所有路径支持 ~ 和环境变量；相对路径相对于本配置文件所在目录。
+
+ledger: ~/ledger/main.bean        # 你的账本入口文件（只在本机读取）
+index_dir: ~/.cache/bean-ai       # 历史索引存放处（含真实数据，勿提交到任何仓库）
+
+ollama:
+  host: http://127.0.0.1:11434    # 只允许 localhost / 局域网地址，公网地址会被拒绝
+  model: qwen3.6:27b              # 分类模型
+  embed_model: bge-m3             # 嵌入模型；不可用时自动退回 embed_fallback
+  embed_fallback: nomic-embed-text
+  num_ctx: 8192                   # >= 8192，避免 few-shot 被静默截断
+  timeout: 600
+
+classify:
+  top_k: 15                       # 每笔交易检索的相似历史条数
+  batch_size: 8                   # 每次调用模型分类的交易笔数
+  confidence_threshold: 0.8       # 低于此置信度输出 `!`
+  rule_min_count: 2               # 同一商户至少出现几次才可走规则
+  rule_min_ratio: 1.0             # 该商户历史上记到同一科目的比例（1.0 = 一直相同）
+
+sources:
+  # 每个账户导出的 CSV 一项。列名写 CSV 表头里的原文。
+  cmb_credit:
+    account: Liabilities:CreditCard:CMB
+    currency: CNY
+    encoding: utf-8               # 国内银行常见 gbk / gb18030 / utf-8-sig
+    delimiter: ","
+    skip_rows: 0                  # 表头之前要跳过的说明行数
+    date_format: "%Y-%m-%d"
+    columns:
+      date: 交易日期
+      amount: 金额
+      payee: 商户名称
+      narration: 交易摘要
+    amount_sign: expense_positive # 消费为正数（多数信用卡）；银行流水消费为负数则用 expense_negative
+    filter_column: 交易状态         # 可选：按某列过滤
+    skip_values: [交易关闭, 已撤销]
+
+  icbc_debit:
+    account: Assets:Bank:ICBC
+    encoding: gbk
+    date_format: "%Y-%m-%d %H:%M:%S"
+    columns:
+      date: 交易时间
+      amount: 金额
+      payee: 对方户名
+      narration: 用途
+      direction: 收/支            # 有收支方向列时用它决定正负，覆盖 amount_sign
+    direction_values:
+      expense: [支出]
+      income: [收入]
